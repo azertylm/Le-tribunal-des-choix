@@ -566,7 +566,7 @@ export const AlphabetteHeader: React.FC<AlphabetteHeaderProps> = ({
               <div className="space-y-4">
                 <div className="p-4 rounded-xl bg-amber-50 dark:bg-amber-500/10 border border-amber-300 dark:border-amber-500/40 space-y-2">
                   <p className="text-sm font-bold text-amber-950 dark:text-amber-200">
-                    Lancement de l’abonnement payant le 7 mai
+                    Début de l’abonnement payant le  7 mai 2027
                   </p>
                   <p className="text-sm text-amber-900 dark:text-amber-100/90 leading-relaxed">
                     Accès complet sans publicité, synchronisation multi-appareils et sauvegarde de
