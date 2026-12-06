@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Ban, Disc3, Hash, Scale, Sliders } from 'lucide-react';
-import { AlphabetteHeader } from './components/AlphabetteHeader';
+
 import { FateWheelMode } from './components/FateWheelMode';
 import { MysteryNumberMode } from './components/MysteryNumberMode';
 import { ParticipantBar } from './components/ParticipantBar';
@@ -217,35 +217,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#F8FAFC] text-[#0F172A] dark:bg-[#09090B] dark:text-[#FAFAFA]">
-      {/* DOUBLE BARRE ALPHABETTE FIXE */}
-      <AlphabetteHeader
-        settings={settings}
-        isSpeaking={isSpeaking}
-        onResetHome={() => {
-          setActiveMode('tribunal');
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        }}
-        onToggleBigMode={() =>
-          setSettings((prev) => {
-            const next = !prev.bigMode;
-            showToast(
-              next ? 'Mode grand texte BIG activé.' : 'Taille de texte standard rétablie.'
-            );
-            return { ...prev, bigMode: next };
-          })
-        }
-        onToggleTheme={() =>
-          setSettings((prev) => ({
-            ...prev,
-            theme: prev.theme === 'dark' ? 'light' : 'dark',
-          }))
-        }
-        onToggleSpeech={handleToggleHeaderSpeech}
-        onTogglePin={handleTogglePin}
-        onToggleSimpleMode={handleToggleSimpleMode}
-        onChangeLanguage={(lang) => updateSettings({ language: lang })}
-        onNotify={showToast}
-      />
+
 
       {/* CONTENU PRINCIPAL : LE TRIBUNAL DES CHOIX */}
       <main
